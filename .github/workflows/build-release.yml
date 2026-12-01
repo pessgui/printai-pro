@@ -1,0 +1,42 @@
+name: Build Printaí Pro Windows Installer
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Build PrintaiPro.exe (PyInstaller)
+        run: python installer/build_windows.py
+
+      - name: Build PrintaiPro_Setup_v1.0.0.exe (Inno Setup)
+        run: iscc installer/PrintaiPro_Setup.iss
+
+      - name: Upload installer artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: PrintaiPro-Windows-Installer
+          path: PrintaiPro_Setup_v1.0.0.exe
+          if-no-files-found: error
+

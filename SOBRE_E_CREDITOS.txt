@@ -1,0 +1,29 @@
+====================================================================
+                     PRINTAÍ PRO (v1.0.0)
+          Sistema Profissional para Mini Impressora Térmica
+====================================================================
+
+CRÉDITOS OFICIAIS
+  Criador e Desenvolvedor: Guilherme Pessoa
+  Instagram: @pessgui  (https://instagram.com/pessgui)
+  Copyright © 2026 Guilherme Pessoa. Todos os direitos reservados.
+
+O QUE ESTE INSTALADOR VAI CONFIGURAR PARA VOCÊ:
+  • Instala o Printaí Pro com todas as dependências integradas
+    (não precisa de Python nem de drivers externos da impressora).
+  • Inclui o Driver USB Plug & Play embutido para Oi Vida OI-1005
+    (GEZHI) e impressoras térmicas 58 mm compatíveis.
+  • Cria atalhos na Área de Trabalho e no Menu Iniciar + Desinstalador
+    oficial em Configurações do Windows -> Aplicativos.
+  • Registra "Imprimir com Printaí Pro" no botão direito do Windows
+    para arquivos PDF, Word (.docx) e Imagens (PNG, JPG, WEBP, BMP).
+
+RECURSOS PRINCIPAIS DO PRINTAÍ PRO:
+  1. Etiquetas Adesivas Rápidas (1 clique + Enter, até 30 itens na tela)
+  2. Estúdio de Arquivos e Fotos (PDF, DOCX, Fotos com modo realista)
+  3. Modelos, Contas, Recibos, Ingressos {NUM}, IA JSON e ANVISA RDC 216
+  4. Gerador de QR Code instantâneo
+  5. Central de Conexões (Cabo USB, Bluetooth e Wi-Fi) + Liberar Papel
+
+Clique em "Avançar" para concluir a instalação com segurança.
+

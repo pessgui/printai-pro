@@ -1,0 +1,30 @@
+# Ambientes virtuais e caches Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Artefatos de build e instaladores binários
+build/
+dist/
+*.spec
+*.exe
+*.zip
+
+# Dados locais e configurações pessoais do usuário
+config.json
+*.db
+*.db-wal
+*.db-shm
+.seeded_v1
+CONTEXTO - PROJETO DA MINI IMPRESSORA.md
+SUPER_RELATORIO_PRINTAI_PRO.md
+docs/screenshots/
+
+# IDE / Sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
